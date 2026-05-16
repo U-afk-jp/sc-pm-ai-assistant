@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "sc-pm-ai-assistant"
+version = "0.1.0"
+description = "Secure AI Assistant for Information Security Specialist Exam"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pymupdf = "^1.24.0"
+langchain = "^0.1.0"
+openai = "^1.0.0"
+python-dotenv = "^1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+bandit = "^1.7.0"
+pip-audit = "^2.7.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

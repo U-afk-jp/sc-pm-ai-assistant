@@ -19,8 +19,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 # セキュリティ要件3: 最小特権の原則に基づき、非ルートユーザー(vscode)を作成
 RUN useradd -m -s /bin/bash vscode && \
-     mkdir -p /opt/poetry && \
-     chown -R vscode:vscode /opt/poetry
+    mkdir -p /opt/poetry && \
+    chown -m vscode:vscode /opt/poetry
 
 USER vscode
 WORKDIR /workspace
